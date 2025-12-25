@@ -1,0 +1,93 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.4"
+  },
+  "cells": [
+    {
+      "id": "setup",
+      "code_hash": "af7176351d4ac8736f3b2c10a9225671",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "48cc4ae24d01d91f2b868258f37dfe06",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "b7d30df98a00f1c3de25948785e07c90",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "467f0c75763d9642a516d0f23ba1ed4b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "hello from function\n['/Users/asaucedo/Programming/marimo-reusable-functions/notebooks', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/bin', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python312.zip', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12/lib-dynload', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/lib/python3.12/site-packages']\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "e9430b5e62651508c5ac9bfc6aef5a2f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&lt;__main__.ClassTest object at 0x1098b3530&gt;</pre>"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "hello from function\n['/Users/asaucedo/Programming/marimo-reusable-functions/notebooks', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/bin', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python312.zip', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12/lib-dynload', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/lib/python3.12/site-packages']\nhello from class\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "PZKp",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}

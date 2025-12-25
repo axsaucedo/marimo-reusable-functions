@@ -1,0 +1,93 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.4"
+  },
+  "cells": [
+    {
+      "id": "setup",
+      "code_hash": "de1832a07d0735b941845e09147c60f9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "2ed718e7eb9edddb5d55725f233f6526",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "hello from function\n['/Users/asaucedo/Programming/marimo-reusable-functions/notebooks', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/bin', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python312.zip', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12/lib-dynload', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/lib/python3.12/site-packages']\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "cecde2e69bc45d51d85db61ba52080d1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&lt;notebook_defs.ClassTest object at 0x1074bd070&gt;</pre>"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "hello from function\n['/Users/asaucedo/Programming/marimo-reusable-functions/notebooks', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/bin', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python312.zip', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12', '/Users/asaucedo/.local/share/uv/python/cpython-3.12.6-macos-aarch64-none/lib/python3.12/lib-dynload', '/Users/asaucedo/Programming/marimo-reusable-functions/.venv/lib/python3.12/site-packages']\nhello from class\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "LXHG",
+      "code_hash": "94dbb061cf6c459a745cecbe1f181608",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UYdC",
+      "code_hash": "291ad35523c14d1c45574054ec8e85cc",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "syntax",
+          "evalue": "line 1\n    !python notebook_calls.py\n    ^\nSyntaxError: invalid syntax\n",
+          "traceback": []
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "KSTc",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
